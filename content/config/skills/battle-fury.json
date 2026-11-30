@@ -17,7 +17,7 @@
 						{
 							"type" : "CREATURE_LEVEL_LIMITER",
 							"minLevel" : 3,
-							"maxlevel" : 63
+							"maxLevel" : 63
 						}
 					]
 				},
@@ -30,7 +30,7 @@
 						{
 							"type" : "CREATURE_LEVEL_LIMITER",
 							"minLevel" : 3,
-							"maxlevel" : 63
+							"maxLevel" : 63
 						}
 					]
 				}

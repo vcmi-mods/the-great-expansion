@@ -16,7 +16,7 @@
 						{
 							"type" : "CREATURE_LEVEL_LIMITER",
 							"minLevel" : 1,
-							"maxlevel" : 3
+							"maxLevel" : 3
 						}
 					]
 				},
@@ -28,7 +28,7 @@
 						{
 							"type" : "CREATURE_LEVEL_LIMITER",
 							"minLevel" : 1,
-							"maxlevel" : 8
+							"maxLevel" : 8
 						}
 					]
 				}
@@ -57,7 +57,7 @@
 						{
 							"type" : "CREATURE_LEVEL_LIMITER",
 							"minLevel" : 1,
-							"maxlevel" : 99
+							"maxLevel" : 99
 						}
 					]
 				},
@@ -67,7 +67,7 @@
 						{
 							"type" : "CREATURE_LEVEL_LIMITER",
 							"minLevel" : 1,
-							"maxlevel" : 2
+							"maxLevel" : 2
 						}
 					]
 				}
@@ -88,7 +88,7 @@
 						{
 							"type" : "CREATURE_LEVEL_LIMITER",
 							"minLevel" : 1,
-							"maxlevel" : 99
+							"maxLevel" : 99
 						}
 					]
 				},
@@ -98,7 +98,7 @@
 						{
 							"type" : "CREATURE_LEVEL_LIMITER",
 							"minLevel" : 1,
-							"maxlevel" : 6
+							"maxLevel" : 6
 						}
 					]
 				}
