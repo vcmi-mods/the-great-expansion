@@ -1,0 +1,44 @@
+{
+	"trestDefendRetals": {
+		"implements": "combatEvent",
+		"script": "tge/trestDefend",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {
+				"bonusType": {
+					"type": "string",
+					"enum": [
+						"ADDITIONAL_RETALIATION"
+					]
+				}
+			},
+			"required": [
+				"bonusType"
+			],
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"trestDefendFirstStrike": {
+		"implements": "combatEvent",
+		"script": "tge/trestDefend",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {
+				"bonusType": {
+					"type": "string",
+					"enum": [
+						"FIRST_STRIKE"
+					]
+				}
+			},
+			"required": [
+				"bonusType"
+			],
+			"additionalProperties": false
+		},
+		"description": ""
+	}
+}

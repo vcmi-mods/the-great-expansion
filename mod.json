@@ -417,6 +417,9 @@
 		"config/skills/verminLord",
 		"config/skills/vitality"
 	],
+	"scripts" : [
+		"config/trestScripts.json"
+	],
 	"spells" : [
 		"config/spells/blocked/absoluteDefense",
 		"config/spells/blocked/instantLightning",

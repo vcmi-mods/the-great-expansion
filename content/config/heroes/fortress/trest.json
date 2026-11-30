@@ -52,37 +52,19 @@
 		"specialty" : {
 			"bonuses" : {
 				"defendRetals" : {
-					"type" : "ON_COMBAT_EVENT",
-					"subtype" : "combatEventDefend",
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "trestDefendRetals",
+					"val" : 1,
 					"addInfo" : {
-						"effect" : [
-							{
-								"action" : "bonus",
-								"targetEnemy" : false,
-								"bonus" : {
-									"type" : "ADDITIONAL_RETALIATION",
-									"val" : 1,
-									"duration" : "STACK_GETS_TURN"
-								}
-							}
-						]
+						"bonusType" : "ADDITIONAL_RETALIATION"
 					}
 				},
 				"defendFirstStrike" : {
-					"type" : "ON_COMBAT_EVENT",
-					"subtype" : "combatEventDefend",
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "trestDefendFirstStrike",
+					"val" : 1,
 					"addInfo" : {
-						"effect" : [
-							{
-								"action" : "bonus",
-								"targetEnemy" : false,
-								"bonus" : {
-									"type" : "FIRST_STRIKE",
-									"val" : 1,
-									"duration" : "STACK_GETS_TURN"
-								}
-							}
-						]
+						"bonusType" : "FIRST_STRIKE"
 					}
 				}
 			}
