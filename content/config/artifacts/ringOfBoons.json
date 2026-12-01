@@ -2,24 +2,24 @@
 	"ringOfBoons" : {
 		"bonuses" : {
 			"bless" : {
-				"addInfo" : 1,
+				"addInfo" : [ 1 ],
 				"subtype" : "spell.bless",
-				"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
 			},
 			"bloodlust" : {
-				"addInfo" : 1,
+				"addInfo" : [ 1 ],
 				"subtype" : "spell.bloodlust",
-				"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
 			},
 			"haste" : {
-				"addInfo" : 1,
+				"addInfo" : [ 1 ],
 				"subtype" : "spell.haste",
-				"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
 			},
 			"stoneSkin" : {
-				"addInfo" : 1,
+				"addInfo" : [ 1 ],
 				"subtype" : "spell.stoneSkin",
-				"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
 			}
 		},
 		"type" : [

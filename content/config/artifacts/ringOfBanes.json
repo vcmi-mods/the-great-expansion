@@ -2,24 +2,24 @@
 	"ringOfBanes" : {
 		"bonuses" : {
 			"curse" : {
-				"addInfo" : 1,
+				"addInfo" : [ 1 ],
 				"subtype" : "spell.curse",
-				"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
 			},
 			"weakness" : {
-				"addInfo" : -1,
+				"addInfo" : [ -1 ],
 				"subtype" : "spell.weakness",
-				"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
 			},
 			"disruptingRay" : {
-				"addInfo" : -1,
+				"addInfo" : [ -1 ],
 				"subtype" : "spell.disruptingRay",
-				"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
 			},
 			"slow" : {
-				"addInfo" : -1,
+				"addInfo" : [ -1 ],
 				"subtype" : "spell.slow",
-				"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
 			}
 		},
 		"type" : [

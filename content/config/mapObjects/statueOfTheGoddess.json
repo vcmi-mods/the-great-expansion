@@ -29,7 +29,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 1,
-										"maxlevel" : 2
+										"maxLevel" : 2
 									}
 								]
 							},
@@ -43,7 +43,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 1,
-										"maxlevel" : 2
+										"maxLevel" : 2
 									}
 								]
 							},
@@ -58,7 +58,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 1,
-										"maxlevel" : 2
+										"maxLevel" : 2
 									}
 								]
 							}
@@ -99,7 +99,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 2,
-										"maxlevel" : 3
+										"maxLevel" : 3
 									}
 								]
 							},
@@ -113,7 +113,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 2,
-										"maxlevel" : 3
+										"maxLevel" : 3
 									}
 								]
 							},
@@ -128,7 +128,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 2,
-										"maxlevel" : 3
+										"maxLevel" : 3
 									}
 								]
 							}
@@ -169,7 +169,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 3,
-										"maxlevel" : 4
+										"maxLevel" : 4
 									}
 								]
 							},
@@ -183,7 +183,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 3,
-										"maxlevel" : 4
+										"maxLevel" : 4
 									}
 								]
 							},
@@ -198,7 +198,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 3,
-										"maxlevel" : 4
+										"maxLevel" : 4
 									}
 								]
 							}
@@ -239,7 +239,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 4,
-										"maxlevel" : 5
+										"maxLevel" : 5
 									}
 								]
 							},
@@ -253,7 +253,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 4,
-										"maxlevel" : 5
+										"maxLevel" : 5
 									}
 								]
 							},
@@ -268,7 +268,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 4,
-										"maxlevel" : 5
+										"maxLevel" : 5
 									}
 								]
 							}
@@ -309,7 +309,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 5,
-										"maxlevel" : 6
+										"maxLevel" : 6
 									}
 								]
 							},
@@ -323,7 +323,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 5,
-										"maxlevel" : 6
+										"maxLevel" : 6
 									}
 								]
 							},
@@ -338,7 +338,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 5,
-										"maxlevel" : 6
+										"maxLevel" : 6
 									}
 								]
 							}
@@ -379,7 +379,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 6,
-										"maxlevel" : 7
+										"maxLevel" : 7
 									}
 								]
 							},
@@ -393,7 +393,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 6,
-										"maxlevel" : 7
+										"maxLevel" : 7
 									}
 								]
 							},
@@ -408,7 +408,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 6,
-										"maxlevel" : 7
+										"maxLevel" : 7
 									}
 								]
 							}
@@ -449,7 +449,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 7,
-										"maxlevel" : 8
+										"maxLevel" : 8
 									}
 								]
 							},
@@ -463,7 +463,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 7,
-										"maxlevel" : 8
+										"maxLevel" : 8
 									}
 								]
 							},
@@ -478,7 +478,7 @@
 									{
 										"type" : "CREATURE_LEVEL_LIMITER",
 										"minLevel" : 7,
-										"maxlevel" : 8
+										"maxLevel" : 8
 									}
 								]
 							}
