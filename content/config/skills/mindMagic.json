@@ -9,9 +9,9 @@
 		"base" : {
 			"effects" : {
 				"frenzy" : {
-					"addInfo" : 21,
+					"addInfo" : [ 21 ],
 					"subtype" : "spell.frenzy",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"hypnotize" : {
 					"subtype" : "spell.hypnotize",
@@ -24,14 +24,14 @@
 					"val" : 14
 				},
 				"mirth" : {
-					"addInfo" : 0,
+					"addInfo" : [ 0 ],
 					"subtype" : "spell.mirth",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"sorrow" : {
-					"addInfo" : 0,
+					"addInfo" : [ 0 ],
 					"subtype" : "spell.sorrow",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}
 			}
 		},
@@ -39,7 +39,7 @@
 			"description" : "{Basic Mind Magic}\n\nFrenzy's Defense to Attack bonus increased by 21%. Hypnotize and Dominate thresholds is increased by 14%.",
 			"effects" : {
 				"frenzy" : {
-					"addInfo" : 21
+					"addInfo" : [ 21 ]
 				},
 				"hypnotize" : {
 					"val" : 14
@@ -48,10 +48,10 @@
 					"val" : 14
 				},
 				"mirth" : {
-					"addInfo" : 0
+					"addInfo" : [ 0 ]
 				},
 				"sorrow" : {
-					"addInfo" : 0
+					"addInfo" : [ 0 ]
 				}
 			},
 			"images" : {
@@ -65,7 +65,7 @@
 			"description" : "{Advanced Mind Magic}\n\nFrenzy's Defense to Attack bonus increased by 42%. Hypnotize and Dominate thresholds is increased by 28%.",
 			"effects" : {
 				"frenzy" : {
-					"addInfo" : 42
+					"addInfo" : [ 42 ]
 				},
 				"hypnotize" : {
 					"val" : 28
@@ -74,10 +74,10 @@
 					"val" : 28
 				},
 				"mirth" : {
-					"addInfo" : 0
+					"addInfo" : [ 0 ]
 				},
 				"sorrow" : {
-					"addInfo" : 0
+					"addInfo" : [ 0 ]
 				}
 			},
 			"images" : {
@@ -91,7 +91,7 @@
 			"description" : "{Expert Mind Magic}\n\nFrenzy's Defense to Attack bonus increased by 63%. Hypnotize and Dominate thresholds is increased by 42%. Mirth and Sorrow Morale modifier increased by 1.",
 			"effects" : {
 				"frenzy" : {
-					"addInfo" : 63
+					"addInfo" : [ 63 ]
 				},
 				"hypnotize" : {
 					"val" : 42
@@ -100,10 +100,10 @@
 					"val" : 42
 				},
 				"mirth" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				},
 				"sorrow" : {
-					"addInfo" : -1
+					"addInfo" : [ -1 ]
 				}
 			},
 			"images" : {

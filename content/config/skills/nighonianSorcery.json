@@ -24,14 +24,14 @@
 					"type" : "SPECIFIC_SPELL_DAMAGE"
 				},
 				"haste" : {
-					"addInfo" : 1,
+					"addInfo" : [ 1 ],
 					"subtype" : "spell.haste",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"stoneSkin" : {
-					"addInfo" : 1,
+					"addInfo" : [ 1 ],
 					"subtype" : "spell.stoneSkin",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}
 			}
 		},
@@ -48,10 +48,10 @@
 					"val" : 14
 				},
 				"haste" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				},
 				"stoneSkin" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				}
 			},
 			"images" : {
@@ -74,10 +74,10 @@
 					"val" : 28
 				},
 				"haste" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				},
 				"stoneSkin" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				}
 			},
 			"images" : {
@@ -100,10 +100,10 @@
 					"val" : 42
 				},
 				"haste" : {
-					"addInfo" : 2
+					"addInfo" : [ 2 ]
 				},
 				"stoneSkin" : {
-					"addInfo" : 2
+					"addInfo" : [ 2 ]
 				}
 			},
 			"images" : {

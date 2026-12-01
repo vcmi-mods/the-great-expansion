@@ -9,24 +9,24 @@
 		"base" : {
 			"effects" : {
 				"fireShield" : {
-					"addInfo" : 0,
+					"addInfo" : [ 0 ],
 					"subtype" : "spell.fireShield",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"bloodlust" : {
-					"addInfo" : 0,
+					"addInfo" : [ 0 ],
 					"subtype" : "spell.bloodlust",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"haste" : {
-					"addInfo" : 0,
+					"addInfo" : [ 0 ],
 					"subtype" : "spell.haste",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"counterstrike" : {
-					"addInfo" : 0,
+					"addInfo" : [ 0 ],
 					"subtype" : "spell.counterstrike",
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT"
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"summonBoar" : {
 					"type" : "SPECIFIC_SPELL_DAMAGE",
@@ -39,16 +39,16 @@
 			"description" : "{Basic Shamanic Lore}\n\nIncreases effectiveness of some spells:\nBloodlust increases Attack by an additional 1.\nFire Shield reflects an additional 4% damage.\nHaste increases Speed by an additional 1.\nSummon Boars summons 14% more units.",
 			"effects" : {
 				"fireShield" : {
-					"addInfo" : 4
+					"addInfo" : [ 4 ]
 				},
 				"bloodlust" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				},
 				"haste" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				},
 				"counterstrike" : {
-					"addInfo" : 0
+					"addInfo" : [ 0 ]
 				},
 				"summonBoar" : {
 					"val" : 14
@@ -65,16 +65,16 @@
 			"description" : "{Advanced Shamanic Lore}\n\nIncreases effectiveness of some spells:\nBloodlust increases Attack by an additional 1.\nFire Shield reflects an additional 7% damage.\nHaste increases Speed by an additional 1.\nSummon Boars summons 28% more units.",
 			"effects" : {
 				"fireShield" : {
-					"addInfo" : 7
+					"addInfo" : [ 7 ]
 				},
 				"bloodlust" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				},
 				"haste" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				},
 				"counterstrike" : {
-					"addInfo" : 0
+					"addInfo" : [ 0 ]
 				},
 				"summonBoar" : {
 					"val" : 28
@@ -91,16 +91,16 @@
 			"description" : "{Expert Shamanic Lore}\n\nIncreases effectiveness of some spells:\nBloodlust increases Attack by an additional 2.\nCounterstrike grants 1 additional counterattack.\nFire Shield reflects an additional 11% damage.\nHaste increases Speed by an additional 2.\nSummon Boars summons 42% more units.",
 			"effects" : {
 				"fireShield" : {
-					"addInfo" : 11
+					"addInfo" : [ 11 ]
 				},
 				"bloodlust" : {
-					"addInfo" : 2
+					"addInfo" : [ 2 ]
 				},
 				"haste" : {
-					"addInfo" : 2
+					"addInfo" : [ 2 ]
 				},
 				"counterstrike" : {
-					"addInfo" : 1
+					"addInfo" : [ 1 ]
 				},
 				"summonBoar" : {
 					"val" : 42
