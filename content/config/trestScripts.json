@@ -1,44 +1,44 @@
 {
-	"trestDefendRetals": {
-		"implements": "combatEvent",
-		"script": "tge/trestDefend",
-		"patches": [],
-		"priority": 0,
-		"schema": {
-			"properties": {
-				"bonusType": {
-					"type": "string",
-					"enum": [
+	"trestDefendRetals" : {
+		"implements" : "combatEvent",
+		"script" : "tge/trestDefend",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {
+				"bonusType" : {
+					"type" : "string",
+					"enum" : [
 						"ADDITIONAL_RETALIATION"
 					]
 				}
 			},
-			"required": [
+			"required" : [
 				"bonusType"
 			],
-			"additionalProperties": false
+			"additionalProperties" : false
 		},
-		"description": ""
+		"description" : ""
 	},
-	"trestDefendFirstStrike": {
-		"implements": "combatEvent",
-		"script": "tge/trestDefend",
-		"patches": [],
-		"priority": 0,
-		"schema": {
-			"properties": {
-				"bonusType": {
-					"type": "string",
-					"enum": [
+	"trestDefendFirstStrike" : {
+		"implements" : "combatEvent",
+		"script" : "tge/trestDefend",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {
+				"bonusType" : {
+					"type" : "string",
+					"enum" : [
 						"FIRST_STRIKE"
 					]
 				}
 			},
-			"required": [
+			"required" : [
 				"bonusType"
 			],
-			"additionalProperties": false
+			"additionalProperties" : false
 		},
-		"description": ""
+		"description" : ""
 	}
 }

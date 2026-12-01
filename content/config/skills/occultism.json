@@ -9,27 +9,37 @@
 		"base" : {
 			"effects" : {
 				"curse" : {
-					"addInfo" : [ 0 ],
+					"addInfo" : [
+						0
+					],
 					"subtype" : "spell.curse",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"weakness" : {
-					"addInfo" : [ 0 ],
+					"addInfo" : [
+						0
+					],
 					"subtype" : "spell.weakness",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"disruptingRay" : {
-					"addInfo" : [ 0 ],
+					"addInfo" : [
+						0
+					],
 					"subtype" : "spell.disruptingRay",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"slow" : {
-					"addInfo" : [ 0 ],
+					"addInfo" : [
+						0
+					],
 					"subtype" : "spell.slow",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"rend" : {
-					"addInfo" : [ 0 ],
+					"addInfo" : [
+						0
+					],
 					"subtype" : "rend",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}
@@ -39,19 +49,29 @@
 			"description" : "{Basic Occultism}\n\nIncreases effectiveness of some spells:\nCurse reduces the target's Damage by an additional 1.\nWeakness reduces Attack by an additional 1.\nSlow reduces Speed by an additional 1.\nDisrupting Ray reduces Defense by an additional 1.\nRend reduces Defense by an additional 1.",
 			"effects" : {
 				"curse" : {
-					"addInfo" : [ 1 ]
+					"addInfo" : [
+						1
+					]
 				},
 				"weakness" : {
-					"addInfo" : [ -1 ]
+					"addInfo" : [
+						-1
+					]
 				},
 				"disruptingRay" : {
-					"addInfo" : [ -1 ]
+					"addInfo" : [
+						-1
+					]
 				},
 				"slow" : {
-					"addInfo" : [ -1 ]
+					"addInfo" : [
+						-1
+					]
 				},
 				"rend" : {
-					"addInfo" : [ -1 ]
+					"addInfo" : [
+						-1
+					]
 				}
 			},
 			"images" : {
@@ -65,19 +85,29 @@
 			"description" : "{Advanced Occultism}\n\nIncreases effectiveness of some spells:\nCurse reduces the target's Damage by an additional 2.\nWeakness reduces Attack by an additional 2.\nSlow reduces Speed by an additional 2.\nDisrupting Ray reduces Defense by an additional 2.\nRend reduces Defense by an additional 2.",
 			"effects" : {
 				"curse" : {
-					"addInfo" : [ 2 ]
+					"addInfo" : [
+						2
+					]
 				},
 				"weakness" : {
-					"addInfo" : [ -2 ]
+					"addInfo" : [
+						-2
+					]
 				},
 				"disruptingRay" : {
-					"addInfo" : [ -2 ]
+					"addInfo" : [
+						-2
+					]
 				},
 				"slow" : {
-					"addInfo" : [ -2 ]
+					"addInfo" : [
+						-2
+					]
 				},
 				"rend" : {
-					"addInfo" : [ -2 ]
+					"addInfo" : [
+						-2
+					]
 				}
 			},
 			"images" : {
@@ -91,19 +121,29 @@
 			"description" : "{Expert Occultism}\n\nIncreases effectiveness of some spells:\nCurse reduces the target's Damage by an additional 3.\nWeakness reduces Attack by an additional 3.\nSlow reduces Speed by an additional 3.\nDisrupting Ray reduces Defense by an additional 3.\nRend reduces Defense by an additional 3.",
 			"effects" : {
 				"curse" : {
-					"addInfo" : [ 3 ]
+					"addInfo" : [
+						3
+					]
 				},
 				"weakness" : {
-					"addInfo" : [ -3 ]
+					"addInfo" : [
+						-3
+					]
 				},
 				"disruptingRay" : {
-					"addInfo" : [ -3 ]
+					"addInfo" : [
+						-3
+					]
 				},
 				"slow" : {
-					"addInfo" : [ -3 ]
+					"addInfo" : [
+						-3
+					]
 				},
 				"rend" : {
-					"addInfo" : [ -3 ]
+					"addInfo" : [
+						-3
+					]
 				}
 			},
 			"images" : {

@@ -24,12 +24,16 @@
 					"type" : "SPECIFIC_SPELL_DAMAGE"
 				},
 				"haste" : {
-					"addInfo" : [ 1 ],
+					"addInfo" : [
+						1
+					],
 					"subtype" : "spell.haste",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				},
 				"fortune" : {
-					"addInfo" : [ 0 ],
+					"addInfo" : [
+						0
+					],
 					"subtype" : "spell.fortune",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}
@@ -48,10 +52,14 @@
 					"val" : 25
 				},
 				"haste" : {
-					"addInfo" : [ 1 ]
+					"addInfo" : [
+						1
+					]
 				},
 				"fortune" : {
-					"addInfo" : [ 0 ]
+					"addInfo" : [
+						0
+					]
 				}
 			},
 			"images" : {
@@ -74,10 +82,14 @@
 					"val" : 50
 				},
 				"haste" : {
-					"addInfo" : [ 1 ]
+					"addInfo" : [
+						1
+					]
 				},
 				"fortune" : {
-					"addInfo" : [ 0 ]
+					"addInfo" : [
+						0
+					]
 				}
 			},
 			"images" : {
@@ -100,10 +112,14 @@
 					"val" : 75
 				},
 				"haste" : {
-					"addInfo" : [ 2 ]
+					"addInfo" : [
+						2
+					]
 				},
 				"fortune" : {
-					"addInfo" : [ 1 ]
+					"addInfo" : [
+						1
+					]
 				}
 			},
 			"images" : {
