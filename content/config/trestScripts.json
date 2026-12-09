@@ -1,6 +1,6 @@
 {
 	"trestDefendRetals" : {
-		"implements" : "combatEvent",
+		"implements" : "battleEvent",
 		"script" : "tge/trestDefend",
 		"patches" : [],
 		"priority" : 0,
@@ -21,7 +21,7 @@
 		"description" : ""
 	},
 	"trestDefendFirstStrike" : {
-		"implements" : "combatEvent",
+		"implements" : "battleEvent",
 		"script" : "tge/trestDefend",
 		"patches" : [],
 		"priority" : 0,
