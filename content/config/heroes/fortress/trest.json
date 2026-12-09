@@ -52,7 +52,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"defendRetals" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "trestDefendRetals",
 					"val" : 1,
 					"addInfo" : {
@@ -60,7 +60,7 @@
 					}
 				},
 				"defendFirstStrike" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "trestDefendFirstStrike",
 					"val" : 1,
 					"addInfo" : {
