@@ -1043,5 +1043,11 @@
     "spell.the-great-expansion.wither.description.none": "{枯萎诅咒}\n\n降低选中部队的攻击力、防御力和速度。",
     "spell.the-great-expansion.wither.name": "枯萎诅咒",
     "mod.name": "大扩展包（测试版）",
-    "mod.description": "这个模组添加：\n\n• 135个新宝物\n\n• 36位新英雄\n\n• 43种新辅助技能\n\n• 14个新地图物体\n\n• 39种新法术\n\n\n\n这个模组同时改变了一些游戏设置：\n\n• 生物可以装备生物宝物。\n\n更多信息请查阅：THE GREAT EXPANSION.pdf."
+    "mod.description": "这个模组添加：\n\n• 135个新宝物\n\n• 36位新英雄\n\n• 43种新辅助技能\n\n• 14个新地图物体\n\n• 39种新法术\n\n\n\n这个模组同时改变了一些游戏设置：\n\n• 生物可以装备生物宝物。\n\n更多信息请查阅：THE GREAT EXPANSION.pdf.",
+    "artifact.the-great-expansion.ntgeBootsOfHaste.description": "{疾行之靴}\r\n\r\n你军队中所有单位的速度+1。",
+    "artifact.the-great-expansion.ntgeBootsOfHaste.event": "你的行程被一名强大的巫师打断，他瞬移至你面前，旋即又消失无踪。你注意到他消失的地方，留下了一双做工精良的靴子。",
+    "artifact.the-great-expansion.ntgeBootsOfHaste.name": "疾行之靴",
+    "mapObject.the-great-expansion.tribalTotem.tribalTotem.description": "在下一场战斗结束前提高英雄的移动力与部队生命值。",
+    "mapObject.the-great-expansion.tribalTotem.tribalTotem.rewards.0": "你通过附近的图腾引导远古力量，暂时提高了部队的耐力。",
+    "object.the-great-expansion.tribalTotem.name": "部落图腾"
 }
