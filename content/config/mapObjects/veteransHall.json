@@ -5,7 +5,7 @@
 		"types" : {
 			"veteransHall" : {
 				"name" : "Veteran's Hall",
-				"description" : "(Increases max damage of t3+ units permanently)",
+				"description" : "(Permanently increases minimum and maximum damage of tier 3+ units in the visiting hero's army by 1)",
 				"rmg" : {
 					"value" : 25372,
 					"rarity" : 100

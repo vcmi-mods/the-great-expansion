@@ -1,0 +1,30 @@
+{
+  "status": "ARCHIVED_PRESERVED",
+  "note": "Historical texts, verbatim; not loaded as translations. No active English target was found. Do not repair historic typos in this archive.",
+  "sourceCommit": "bc5b3353ea5019e58d3259e4f7f8a2987e9af2ef",
+  "cleanupCommit": "897072fecb26baa475ff70cbeddd52cb59eb8985",
+  "reviewHead": "7355c711dc0027ab7a403ec215af812a9d8abd18",
+  "translations": {
+    "polish": {
+      "mapObject.the-great-expansion.ancientTeacher.ancientTeacher.description": "Daje znaczną ilość doświadczenia każdemu odwiedzającemu bohaterowi.",
+      "mapObject.the-great-expansion.lostWagon.lostWagon.description": "Ktoś porzucił tą taczkę. Jeśli nikt jej nie zbadał, można tam znaleźć najróżniejsze rzeczy!",
+      "mapObject.the-great-expansion.smugglersCart.smugglersCart.description": "Czasem można tu kupić losowy artefakt.",
+      "mapObject.the-great-expansion.spymasterDen.spymasterDen.description": "Za drobną opłatą można odkryć olbrzymi obszar mapy.",
+      "skill.the-great-expansion.houndsOfWar.description.advanced": "{Pochód Hien - poziom zaawansowany}\n\n26% jednostek zabitych przez Gnolle (zaokrąglając w dół) jest dodawane do atakującego oddziału.",
+      "skill.the-great-expansion.houndsOfWar.description.basic": "{Pochód Hien - poziom podstawowy}\n\n13% jednostek zabitych przez Gnolle (zaokrąglając w dół) jest dodawane do atakującego oddziału.",
+      "skill.the-great-expansion.houndsOfWar.description.expert": "{Pochód Hien - poziom mistrzowski}\n\n40% jednostek zabitych przez Gnolle (zaokrąglając w dół) jest dodawane do atakującego oddziału.",
+      "skill.the-great-expansion.houndsOfWar.name": "Pochód Hien"
+    },
+    "chinese": {
+      "skill.the-great-expansion.mentor.description.advanced": "{中级导师召唤}\n\n战斗开始时召唤一队中等数量的魔幻法师，召唤的具体数量取决于英雄的力量。。",
+      "skill.the-great-expansion.mentor.description.basic": "{初级导师召唤}\n\n战斗开始时召唤一队小数量的魔幻法师，召唤的具体数量取决于英雄的力量。",
+      "skill.the-great-expansion.mentor.description.expert": "{高级导师召唤}\n\n战斗开始时召唤一队大数量的魔幻法师，召唤的具体数量取决于英雄的力量。",
+      "skill.the-great-expansion.mentor.name": "导师召唤",
+      "spell.the-great-expansion.intervention.description.advanced": "{中级干涉大法\n\n对目标造成水系伤害并阻止其施放魔法。\n\n伤害比初级干涉大法高40点。",
+      "spell.the-great-expansion.intervention.description.basic": "{初级干涉大法}\n\n对目标造成水系伤害并阻止其施放魔法。",
+      "spell.the-great-expansion.intervention.description.expert": "{高级干涉大法}\n\n对目标造成水系伤害并阻止其施放魔法。\n\n伤害比初级干涉大法高90点。",
+      "spell.the-great-expansion.intervention.description.none": "{干涉大法}\n\n对目标造成水系伤害并阻止其施放魔法。",
+      "spell.the-great-expansion.intervention.name": "干涉大法"
+    }
+  }
+}

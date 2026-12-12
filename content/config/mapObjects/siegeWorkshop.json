@@ -118,7 +118,7 @@
 						"message" : "Oi, you buying an upgrade for 800 gold, 1 wood and 1 ore? It will increase Max Health of all war machines owned by all your heroes by 5."
 					}
 				],
-				"onSelectMessage" : "{Siege Workshop}\r\n\r\nOi, I got machines and I can make 'em better. So what do ye want?\n\nBallista: Costs 1000 Gold, 3 Wood and 3 Ore.\nFirst Aid Tent: Costs 750 Gold.\nAmmo Cart: Costs 500 Gold, 1 Wood and 1 Ore.\nUpgrade: Costs 800 Gold, 1 Wood and 1 Ore. Increases Health of war machines under player's control by 5 permanently (stacks).",
+				"onSelectMessage" : "{Siege Workshop}\r\n\r\nOi, I got machines and I can make 'em better. So what do ye want?\n\nBallista: Costs 1000 Gold, 1 Wood and 1 Ore.\nFirst Aid Tent: Costs 750 Gold.\nAmmo Cart: Costs 500 Gold, 1 Wood and 1 Ore.\nUpgrade: Costs 800 Gold, 1 Wood and 1 Ore. Increases Health of war machines under player's control by 5 permanently (stacks).",
 				"onEmptyMessage" : "{Siege Workshop}\r\n\r\nOi, yo need some wood, ore and/or gold to get some war machines and/or upgrades.",
 
 				"description" : "(Sells war machines and upgrades their health)",
